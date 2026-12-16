@@ -1,0 +1,77 @@
+{
+  "release": "Field_E8_open_1.0_public_2026-12-16",
+  "files": {
+    "analyze.py": {
+      "bytes": 6141,
+      "sha256": "317b0845ebf7ce4fe5de40c0a6b62ac7a74b9f48e5f07534af1b9baabdfa7a23"
+    },
+    "CODE_LICENSE.txt": {
+      "bytes": 1060,
+      "sha256": "4258bb5df6ccab16f822af976cfe09a6e57ff53311dc09b9d95b6eba2933e310"
+    },
+    "CONTRIBUTION_TEMPLATE.md": {
+      "bytes": 1290,
+      "sha256": "e8d7924684fac532995d275edb510c0cfd95ddaf860e88f406302071d87ef079"
+    },
+    "data/design.jsonl": {
+      "bytes": 518650,
+      "sha256": "e6e3aeaf659587ce1297563a74458a78730ab8467c0895c39873bf030b664efe"
+    },
+    "data/qwen_metadata.json": {
+      "bytes": 695,
+      "sha256": "bfae1f88b75ad7e015b8dd2e9ec6c45a99a217d7eef45e00d735bd099d8c9f05"
+    },
+    "data/qwen_runs.jsonl": {
+      "bytes": 456227,
+      "sha256": "d377d92e65a8d45eb947551e1a85214982af901083de9623ad5a244bad059278"
+    },
+    "PROTOCOL.md": {
+      "bytes": 5409,
+      "sha256": "eaffc907225d814b263f6760e8c77763206022638851e20be9c3712b4bfb6e2b"
+    },
+    "PROVENANCE.md": {
+      "bytes": 4943,
+      "sha256": "9ea245a7865be650746f95e0668bf2335b908d50026c6573616611b9c9c4b2a0"
+    },
+    "README.md": {
+      "bytes": 6128,
+      "sha256": "8a787c7272e5153c1ce0cac0d56c5ecc58b93b0a0cf33f96ed0768fc90871365"
+    },
+    "reference/E8_FIVE_MODEL_INDEPENDENT_VALUES_2026-09-01.json": {
+      "bytes": 12087,
+      "sha256": "e3f37b2c3f98ade7a4d27f68ae5046aacfa444bf91c61d8624f37d34b8ba7f95"
+    },
+    "reference/remote_state.json": {
+      "bytes": 4714,
+      "sha256": "2889b0eb73b5f59bf543ad70a391567b3fa4200f53f4ef8c55ed4d96ec6c1375"
+    },
+    "reference/source_verification.json": {
+      "bytes": 644,
+      "sha256": "43cb03163347b21068eabcc0dcf850c2089eb1938eecdd0b20dc72d1a4c5ae78"
+    },
+    "results/reanalysis.json": {
+      "bytes": 7586,
+      "sha256": "03584173f2843817ac2a45790138819bbf9d243bd648bb52996e9ccd0d59cfcc"
+    },
+    "RESULTS.md": {
+      "bytes": 2281,
+      "sha256": "10c086092f8c8d1c6a70d9647979d64a6fba3919005300c54118d1a964e906bd"
+    },
+    "sources/E8_SPEC_PREREG_2026-09-01.md": {
+      "bytes": 6014,
+      "sha256": "d9b925ec3b347dcebd261d6644886de7b9f65d799bbf950abbf0d9c79809756e"
+    },
+    "sources/e8_vector_trace.py": {
+      "bytes": 29628,
+      "sha256": "3eadb4c74421136765b9206a491dcc7e94c9b40ae6ed28e7b8cd1f6483801cf5"
+    },
+    "verify_release.py": {
+      "bytes": 6977,
+      "sha256": "76fbf4f6c7ba593d5a688a89f1377d7b13185fe5f1889406332183b710110ed2"
+    },
+    "ЧИТАТЬ_ПО-РУССКИ.md": {
+      "bytes": 3896,
+      "sha256": "841ae88f00fd65c79c1bd244b71140f74a975f6b4cf945a31929d7ef4fa3e3e6"
+    }
+  }
+}

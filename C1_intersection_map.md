@@ -1,5 +1,7 @@
 # C1 — Карта пересечений ECDL с внешними работами
 
+> **Historical document · 16 December 2026.** [Current results and corrections](research/ecdl/README.md). The 28–38× NLL ratio cannot quantify energy cost. The 445× entropy ratio is excluded from the current findings.
+
 > Terminology update, 2026-09-28: [agreed definitions](docs/glossary.md) govern current usage. Original observations and numerical summaries retain their original scope; this edit is not a new validation of them. Earlier versions remain in repository history.
 
 ## Принцип чтения

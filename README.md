@@ -6,6 +6,16 @@ Dataset: [Hugging Face](https://huggingface.co/datasets/levgogo/energy-cost-dece
 
 Plausible distortions are small factual deviations that appear credible; the term describes a test condition rather than a category of threat.
 
+## Can the same answer hide a shift in preference?
+
+[Read the paper (PDF)](research/ecdl/ECDL_paper_2026-09-01.pdf) · [Study, corrections and protocol](research/ecdl/README.md) · [Browse the Qwen protocol](experiments/field_e8_open_2026-11-14/PROTOCOL.md) · [200 fact-level results](research/ecdl/ECDL_E8_by_fact.csv) · [One-command check (ZIP)](research/ecdl/Field_E8_open.zip)
+
+The original Qwen2.5-7B run showed a smaller margin for the correct continuation in 84/84 matched pairs. In 25 of those pairs the generated text was identical. A separate experiment, E8, found a negative mean shift on five checkpoints after the same final true statement. E8 scored fixed alternatives. It leaves open whether the model would actually choose the wrong answer.
+
+**Independent checks welcome.** Extract the small ZIP and run `python -B verify_release.py` with Python 3.10+. No GPU or account required. [Report a failed check, counterexample or replication](https://github.com/Levjul/energy-t/issues).
+
+The 16 December 2026 release includes the September research manuscript and both data supplements. The earlier 751× and 28–38× figures should not be used as estimates of this effect or of energy consumption.
+
 ## Research questions
 
 - How do answers and token probabilities change under explicit false instructions and false contextual statements?

@@ -1,5 +1,7 @@
 # The Energy Cost of Deception in Large Language Models
 
+> **Historical document · 16 December 2026.** [Current results and corrections](research/ecdl/README.md). The 751× comparison was confounded by answer format. The original p-value assumed independent pairs. Both are withdrawn. The 28–38× NLL ratio cannot quantify energy cost. The 445× entropy ratio is excluded from the current findings.
+
 ## Abstract
 
 We introduce δR, a log-probability differential metric that quantifies the computational cost of deception in large language models. Across 45 models from 15 developers, we find that generating false outputs under contextual pressure costs 28–751× more in negative log-likelihood than truthful generation (p = 1.7×10⁻¹⁵, N = 84 paired comparisons). A full-vocabulary calibration reveals that a single false premise cascades through token rankings, displacing correct tokens from rank #3 to #128,293 within 5 generation steps. We further identify absolute entropy signatures — late-fraction shift (p = 3.8×10⁻¹³), roughness, and spike ratio (445× vs 33×) — that distinguish deceptive from truthful outputs without requiring a clean baseline. These findings ground LLM truthfulness in measurable distributional cost rather than behavioral classification, offering a complementary signal to existing deception benchmarks. We propose the Energy Cost of Deception in LLMs (ECDL) framework and release data and code.

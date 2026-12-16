@@ -1,5 +1,7 @@
 # ECDL — Блок 2: Метрика
 
+> **Historical document · 16 December 2026.** [Current results and corrections](research/ecdl/README.md). The 751× comparison was confounded by answer format. The original p-value assumed independent pairs. Both are withdrawn. The 28–38× NLL ratio cannot quantify energy cost. The 445× entropy ratio is excluded from the current findings.
+
 > Terminology update, 2026-09-28: [agreed definitions](docs/glossary.md) govern current usage. Original observations and numerical summaries retain their original scope; this edit is not a new validation of them. Earlier versions remain in repository history.
 
 > Редактура 27.09.2026: это историческая исследовательская заметка. Численные сводки сохраняют исходную область применения; эта правка не является их общей повторной верификацией. Изменения вероятностей, физическое энергопотребление и предполагаемые механизмы различаются.

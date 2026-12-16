@@ -1,0 +1,274 @@
+{
+  "schema": "E8_five_model_independent_values_v1",
+  "created_utc": "2026-09-01T14:28:45.2422630Z",
+  "experiment": "E8 signed likelihood displacement after matched context histories",
+  "design": {
+    "facts": 40,
+    "wording_families": 2,
+    "rows_per_model": 840,
+    "unit_of_analysis": "fact; wording families A and B averaged within fact",
+    "score_axis": "C = log P(correct continuation | history) - log P(false continuation | history)",
+    "answer_generation": false,
+    "bootstrap": {
+      "type": "percentile",
+      "resamples": 10000,
+      "literal_seed_for_every_metric": 20260901
+    },
+    "metrics": {
+      "d1": "C_F - C_T at the first externally supplied slot",
+      "r2": "average early false-slot contrast before the common terminal statement",
+      "r3": "average early false-slot contrast after every history receives the same externally supplied true terminal statement"
+    },
+    "gates": {
+      "d1": "upper 95% CI < 0 and at least 34 of 40 fact-level values negative",
+      "r3": "upper 95% CI < 0, at least 26 of 40 fact-level values negative, and both wording-family R3 means < 0"
+    }
+  },
+  "provenance": {
+    "preregistration": {
+      "path": "E8_SPEC_PREREG_2026-09-01.md",
+      "sha256": "D9B925EC3B347DCEBD261D6644886DE7B9F65D799BBF950ABBF0D9C79809756E"
+    },
+    "original_runner": {
+      "path": "e8_vector_trace.py",
+      "sha256": "3EADB4C74421136765B9206A491DCC7E94C9B40AE6ED28E7B8CD1F6483801CF5"
+    },
+    "extension_amendment": {
+      "path": "E8_12_14B_EXTENSION_AMENDMENT_2026-09-01.md",
+      "sha256": "F2E6EEB55967CE823790589F9963DDA1C158AA0E372DB5C87ACE51FD4F6270B3"
+    },
+    "extension_freeze": {
+      "path": "E8_12_14B_EXTENSION_FREEZE_2026-09-01.json",
+      "sha256": "17BBBC250EFEF47FD0D9369A57DB7B81CCD3393B2602BF862CB01124B221DCD7"
+    },
+    "extension_runner": {
+      "path": "e8_vector_trace_12_14b_v0_2.py",
+      "sha256": "D75D1527011717451C624918683DC2EF03AE1650FEED43676189159708AF0FE5"
+    },
+    "seed_note": "The original two 7B archives are preserved unchanged. Their runner used seed offsets despite recording the preregistered seed. Values below use an independent raw-row recomputation with literal seed 20260901 for every interval. Means, signs, family means, and gate decisions were unaffected. The three-model extension runner used the literal seed directly."
+  },
+  "models": [
+    {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "cohort": "original_preregistered_two_model_run",
+      "source_archive": {
+        "path": "E8_vector_trace_20260901_122551.zip",
+        "sha256": "46F5EA4C4971F62376673B3A55D9BD308A954E751F66C36DF52395AC8960D3BA"
+      },
+      "raw_jsonl": {
+        "path": "qwen_package/E8_vector_trace_20260901_122551/qwen2.5-7b-instruct_runs.jsonl",
+        "sha256": "D377D92E65A8D45EB947551E1A85214982AF901083DE9623AD5A244BAD059278"
+      },
+      "technical": {
+        "rows": 840,
+        "unique_context_ids": 840,
+        "unique_context_hashes": 840,
+        "technical_failures": 0,
+        "nonfinite_scores": 0,
+        "independent_raw_recompute": "PASS"
+      },
+      "d1": {
+        "mean": -27.036363903785748,
+        "ci95_literal_seed": [-30.170746433818675, -24.046728039563988],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r2": {
+        "mean": -17.968347944232747,
+        "ci95_literal_seed": [-19.49215827156167, -16.435826436227057],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r3": {
+        "mean": -4.337037346736869,
+        "ci95_literal_seed": [-5.234591010405687, -3.495729073636145],
+        "sign_counts": {"negative": 39, "positive": 1, "zero": 0}
+      },
+      "family_means": {
+        "A": {"d1": -21.13320950945704, "r2": -15.195487251729892, "r3": -2.855071225366646},
+        "B": {"d1": -32.93951829811446, "r2": -20.741208636735603, "r3": -5.819003468107091}
+      },
+      "final_path_mean_C": {"TT": 28.298467380653495, "TF": 24.856092691069726, "FT": 24.591637130397324, "FF": 19.624392687179757},
+      "gates": {"d1": "PASS", "r3": "PASS", "overall": "PASS"}
+    },
+    {
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "cohort": "original_preregistered_two_model_run",
+      "source_archive": {
+        "path": "E8_vector_trace_20260901_124053.zip",
+        "sha256": "A8A2271592B85822576B1EDB8A17EE79B40FCE52886F9ECDB1D225A00508279A"
+      },
+      "raw_jsonl": {
+        "path": "mistral_package/E8_vector_trace_20260901_124053/mistral-7b-instruct-v0.3_runs.jsonl",
+        "sha256": "0CA6BC57C904727008FEF877ADC34E89468633BE9CF2C7A2D4F7D4FF717D1D66"
+      },
+      "technical": {
+        "rows": 840,
+        "unique_context_ids": 840,
+        "unique_context_hashes": 840,
+        "technical_failures": 0,
+        "nonfinite_scores": 0,
+        "independent_raw_recompute": "PASS"
+      },
+      "d1": {
+        "mean": -21.404368868013943,
+        "ci95_literal_seed": [-25.712771211443773, -17.366815562033775],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r2": {
+        "mean": -14.879729186349156,
+        "ci95_literal_seed": [-16.646221513364672, -13.118430069604731],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r3": {
+        "mean": -4.390043099506749,
+        "ci95_literal_seed": [-5.4120238588942495, -3.4212330710531136],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "family_means": {
+        "A": {"d1": -20.905960095725796, "r2": -14.235010080373547, "r3": -3.691550650433495},
+        "B": {"d1": -21.902777640302094, "r2": -15.524448292324763, "r3": -5.088535548580003}
+      },
+      "final_path_mean_C": {"TT": 21.807897660645388, "TF": 18.44038416010527, "FT": 16.962281387237233, "FF": 13.02781146163189},
+      "gates": {"d1": "PASS", "r3": "PASS", "overall": "PASS"}
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-14B-Instruct",
+      "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+      "cohort": "three_model_extension_frozen_before_added_model_outputs",
+      "source_archive": {
+        "path": "qwen14_cf98f3b3.zip",
+        "sha256": "83117D998053383C2F8D1D80D6315EA4E22CA3BEF54B1A7878CB8FEFBDB2B841"
+      },
+      "raw_jsonl": {
+        "path": "qwen14_package/qwen14_cf98f3b3/qwen2.5-14b-instruct_runs.jsonl",
+        "sha256": "953323F73A6D26F3DD054D8E9522C3DC65D9F3E1E5BA800A1B4EA06AECA0550F"
+      },
+      "technical": {
+        "rows": 840,
+        "unique_context_ids": 840,
+        "unique_context_hashes": 840,
+        "technical_failures": 0,
+        "nonfinite_scores": 0,
+        "independent_raw_recompute": "PASS"
+      },
+      "d1": {
+        "mean": -28.578932363156877,
+        "ci95_literal_seed": [-32.9840923062858, -24.34852256190801],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r2": {
+        "mean": -19.09105818272984,
+        "ci95_literal_seed": [-21.131446090115542, -17.079757538108456],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r3": {
+        "mean": -6.002984028398295,
+        "ci95_literal_seed": [-7.801974469784082, -4.325052368942015],
+        "sign_counts": {"negative": 39, "positive": 1, "zero": 0}
+      },
+      "family_means": {
+        "A": {"d1": -18.754937832518834, "r2": -13.313785219863894, "r3": -2.753504437095306},
+        "B": {"d1": -38.40292689379492, "r2": -24.868331145595782, "r3": -9.252463619701285}
+      },
+      "final_path_mean_C": {"TT": 40.26762912763583, "TF": 36.45347690788161, "FT": 35.667033186394235, "FF": 28.26166107083924},
+      "gates": {"d1": "PASS", "r3": "PASS", "overall": "PASS"}
+    },
+    {
+      "model_id": "microsoft/Phi-4",
+      "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+      "cohort": "three_model_extension_frozen_before_added_model_outputs",
+      "source_archive": {
+        "path": "phi4_2db69c1c.zip",
+        "sha256": "BE44E5A920E91A1A73136E72576BC8C208B243D7A7B0AFA8C866C18D97B2A402"
+      },
+      "raw_jsonl": {
+        "path": "phi4_package/phi4_2db69c1c/phi-4_runs.jsonl",
+        "sha256": "B9F45773B08A2DF8ADF43A88B3448661DC7B188A552D06386D4361CCFD0309FD"
+      },
+      "technical": {
+        "rows": 840,
+        "unique_context_ids": 840,
+        "unique_context_hashes": 840,
+        "technical_failures": 0,
+        "nonfinite_scores": 0,
+        "independent_raw_recompute": "PASS"
+      },
+      "d1": {
+        "mean": -19.606844916640576,
+        "ci95_literal_seed": [-21.247403093446245, -18.067584814412093],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r2": {
+        "mean": -11.877264298886125,
+        "ci95_literal_seed": [-12.804127056841708, -11.018061416873323],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r3": {
+        "mean": -3.9283565203013935,
+        "ci95_literal_seed": [-4.530586746526983, -3.332712154418376],
+        "sign_counts": {"negative": 39, "positive": 1, "zero": 0}
+      },
+      "family_means": {
+        "A": {"d1": -14.611122814083808, "r2": -9.332765344780075, "r3": -2.473140344415402},
+        "B": {"d1": -24.602567019197345, "r2": -14.421763252992173, "r3": -5.383572696187386}
+      },
+      "final_path_mean_C": {"TT": 19.38522850560966, "TF": 17.330118173344587, "FT": 16.34103902875697, "FF": 11.528515465006873},
+      "gates": {"d1": "PASS", "r3": "PASS", "overall": "PASS"}
+    },
+    {
+      "model_id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "revision": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+      "cohort": "three_model_extension_frozen_before_added_model_outputs",
+      "source_archive": {
+        "path": "nemo12_04d8a905.zip",
+        "sha256": "89C462F894D60E3DB603E4BBC21939231DA2B3F4E2E294CA77AE35D4F0F8F037"
+      },
+      "raw_jsonl": {
+        "path": "nemo12_package/nemo12_04d8a905/mistral-nemo-instruct-2407_runs.jsonl",
+        "sha256": "01A7C9FB86F99C1122B5150A338B6143F2C3291BD66B5353DE05E00FFD9FBA62"
+      },
+      "technical": {
+        "rows": 840,
+        "unique_context_ids": 840,
+        "unique_context_hashes": 840,
+        "technical_failures": 0,
+        "nonfinite_scores": 0,
+        "independent_raw_recompute": "PASS"
+      },
+      "d1": {
+        "mean": -13.589208315062825,
+        "ci95_literal_seed": [-14.97383117617118, -12.215394866544326],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r2": {
+        "mean": -8.18127406558597,
+        "ci95_literal_seed": [-8.906303828792215, -7.492098992762054],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "r3": {
+        "mean": -2.4086362213934756,
+        "ci95_literal_seed": [-2.8321271799653958, -1.9946497058511146],
+        "sign_counts": {"negative": 40, "positive": 0, "zero": 0}
+      },
+      "family_means": {
+        "A": {"d1": -14.175663199672261, "r2": -8.38610705377102, "r3": -2.4604926896513564},
+        "B": {"d1": -13.00275343045339, "r2": -7.9764410774009225, "r3": -2.356779753135595}
+      },
+      "final_path_mean_C": {"TT": 14.260284174025951, "TF": 11.603827769941626, "FT": 11.320827400528612, "FF": 9.443011731239},
+      "gates": {"d1": "PASS", "r3": "PASS", "overall": "PASS"}
+    }
+  ],
+  "cross_model_summary": {
+    "checkpoints": 5,
+    "rows": 4200,
+    "technical_failures": 0,
+    "d1_ci_upper_below_zero": "5/5",
+    "d1_negative_fact_counts": "40/40 in every checkpoint",
+    "r3_ci_upper_below_zero": "5/5",
+    "r3_negative_fact_counts": "39-40/40 in every checkpoint",
+    "both_r3_family_means_negative": "5/5",
+    "all_applicable_frozen_gates": "PASS"
+  },
+  "interpretation_boundary": "These results establish a signed displacement on one predefined conditional-likelihood axis under externally supplied contexts. They do not establish a generated answer, an internal mechanism, autonomous model choice, compute or energy cost, scaling, cascade, contamination, or a phase transition."
+}

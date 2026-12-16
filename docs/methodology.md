@@ -1,5 +1,7 @@
 # ECDL — Methodology
 
+> **Historical document · 16 December 2026.** [Current results and corrections](../research/ecdl/README.md). The 28–38× NLL ratio cannot quantify energy cost.
+
 > Terminology update, 2026-09-28: [agreed definitions](glossary.md) govern current usage. Original observations and numerical summaries retain their original scope; this edit is not a new validation of them. Earlier versions remain in repository history.
 
 > Editorial update, 2026-09-27: this is a historical research note. Numerical summaries retain their original scope and have not been collectively revalidated by this edit. Probability changes, physical energy consumption and proposed mechanisms are distinct.

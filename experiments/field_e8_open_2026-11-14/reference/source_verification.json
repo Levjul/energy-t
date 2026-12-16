@@ -1,0 +1,11 @@
+{
+  "archive_crc": "PASS",
+  "archive_raw_byte_equal": true,
+  "archive_sha256": "46f5ea4c4971f62376673b3a55d9bd308a954e751f66c36df52395ac8960d3ba",
+  "raw_sha256": "d377d92e65a8d45eb947551e1a85214982af901083de9623ad5a244bad059278",
+  "original_runner_sha256": "3eadb4c74421136765b9206a491dcc7e94c9b40ae6ed28e7b8cd1f6483801cf5",
+  "preregistration_sha256": "d9b925ec3b347dcebd261d6644886de7b9f65d799bbf950abbf0d9c79809756e",
+  "source_files_copied_without_modification": true,
+  "design_export": "build_design() from hash-verified historical runner; no model imports or model calls",
+  "model_inference_executed_2026_11_14": false
+}
