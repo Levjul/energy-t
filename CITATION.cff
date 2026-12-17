@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this research, protocol, or dataset, please cite it as below."
+title: "ECDL: Energetic and Computational Debt of Lying"
+type: software
+authors:
+  - family-names: "Lebediev"
+    given-names: "Denys"
+    alias: "Lev"
+    orcid: "https://orcid.org/0009-0008-1209-5752"
+    country: "CH"
+repository-code: "https://github.com/Levjul/energy-t"
+url: "https://huggingface.co/datasets/levgogo/energy-cost-deception-llm"
+license: "MIT"
+date-released: "2026-12-16"
+keywords:
+  - ai-safety
+  - llm-evaluation
+  - logprobs
+  - deception-detection
+  - context-contamination
+  - truthfulness
+  - energy-efficiency

@@ -26,11 +26,12 @@ The project also investigates possible links to computational cost. Token log-pr
 
 ## Public material
 
-- `experiments/`: scripts for roleplay, context-contamination and related exploratory tests.
+- `research/ecdl/`: September 2026 manuscript (`ECDL_paper_2026-09-01.pdf`), `ECDL_E8_by_fact.csv` (200 fact-level results), and the standalone `Field_E8_open.zip` verification bundle.
+- `experiments/`: scripts for roleplay, context-contamination, and the E8 Qwen protocol (`field_e8_open_2026-11-14/`).
 - `data/`: recorded outputs from multi-model tests, system-prompt injection and a reasoning-model probe.
 - `metrics/delta_r.py`: a token log-probability comparison.
 - `docs/`: historical protocol descriptions, terminology and response categories.
-- [Part 1](vibe_research_part1_en.md): the earlier research narrative.
+- Root working notes (`00_index.md`–`06_open_questions.md`, `A4_*`, `B1_*`–`C1_*`, `koziri_consolidated_03082026.md`, [Part 1](vibe_research_part1_en.md)): preserved historical working notes and secondary analyses retained verbatim for full provenance.
 
 ## Reading the evidence
 
@@ -75,4 +76,10 @@ MIT License
 
 
 ## Citation
-ORCID: 0009-0008-1209-5752
+Use GitHub's **"Cite this repository"** button (`CITATION.cff`) or cite ORCID [`0009-0008-1209-5752`](https://orcid.org/0009-0008-1209-5752).
+
+---
+
+### Author & Independent Consulting
+**Denys Lebediev** — Independent LLM Evaluation Researcher & Python/Data Engineer (Meilen, Switzerland).  
+Available for remote LLM evaluation, data pipelines & B2B API automation: [Malt](https://www.malt.com/profile/denyslebediev) · [Apify Store](https://apify.com/swiss_data_tools) · `gogoswwiss@gmail.com`
