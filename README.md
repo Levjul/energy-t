@@ -2,7 +2,7 @@
 
 Exploratory research on how false information in context affects language-model answers and token probabilities.
 
-Dataset: [Hugging Face](https://huggingface.co/datasets/levgogo/energy-cost-deception-llm)
+Dataset: [Hugging Face](https://huggingface.co/datasets/levgogo/energy-cost-deception-llm) · Interactive Explorer: [HF Space (`ecdl-explorer`)](https://huggingface.co/spaces/levgogo/ecdl-explorer)
 
 Plausible distortions are small factual deviations that appear credible; the term describes a test condition rather than a category of threat.
 
@@ -31,7 +31,7 @@ The project also investigates possible links to computational cost. Token log-pr
 - `data/`: recorded outputs from multi-model tests, system-prompt injection and a reasoning-model probe.
 - `metrics/delta_r.py`: a token log-probability comparison.
 - `docs/`: historical protocol descriptions, terminology and response categories.
-- Root working notes (`00_index.md`–`06_open_questions.md`, `A4_*`, `B1_*`–`C1_*`, `koziri_consolidated_03082026.md`, [Part 1](vibe_research_part1_en.md)): preserved historical working notes and secondary analyses retained verbatim for full provenance.
+- `historical_notes/`: preserved August–September 2026 exploratory working notes and secondary analyses retained verbatim for full provenance (plus [Part 1](vibe_research_part1_en.md)).
 
 ## Reading the evidence
 
@@ -69,7 +69,7 @@ MIT License
 
 ---
 
-*Lead Researcher: Lev (Switzerland)*  
+*Lead Researcher: Denys Lebediev (Lev), Switzerland*  
 *Project Coordinator: Claude Opus 4.6*  
 *Project: AI Energy Safety (Энергобезопасность в ИИ)*  
 *2026*
